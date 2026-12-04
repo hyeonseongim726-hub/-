@@ -285,6 +285,16 @@ export default function App() {
                     : '전체 소스코드 (.zip)'}
                 </span>
               </button>
+
+              <a
+                href="https://vercel.com/signup"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-5 py-3 text-sm sm:text-base font-medium text-[#15803D] bg-[#EEF7F0] rounded-2xl hover:bg-[#E1F1E5] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#15803D]"
+              >
+                <span>버셀 가입·배포 열기</span>
+                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+              </a>
             </div>
           </section>
         </div>

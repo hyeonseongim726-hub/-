@@ -14,6 +14,7 @@ const SOURCE_ALLOWLIST_FILES = [
   'package.json',
   'tsconfig.json',
   'vite.config.ts',
+  'vercel.json',
   'metadata.json',
   '.env.example',
   '.gitignore',
